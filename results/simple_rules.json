@@ -6,5 +6,8 @@
  "learning_answers": 10645,
  "held_out_wrong": 166,
  "held_out_answers": 639,
- "key_alone_held_out_wrong": 201
+ "key_alone_held_out_wrong": 201,
+ "no_mistake_wrong": 99,
+ "named_mistake_wrong": 67,
+ "sorted_480_wrong": 87
 }

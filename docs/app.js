@@ -4,7 +4,7 @@ import { QUESTIONS, NONE } from "./questions.js";
 const $ = (id) => document.getElementById(id);
 const UNSURE = "unsure";
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
-const state = { q: "33472", option: null, sorted: false, raters: false, open: null, added: [], moved: {} };
+const state = { q: "33472", option: null, sorted: false, raters: false, open: null, added: [], moved: {}, only: false };
 const models = {};
 let nextId = -1;
 
@@ -57,7 +57,7 @@ async function load(q) {
 /** The class for the chosen wrong answer: held-out students plus anything typed in. */
 function slips() {
   const own = state.added.filter((a) => a.q === state.q);
-  return [...own, ...models[state.q].answers].filter((a) => a.option === state.option).map((a) => {
+  return [...own, ...(state.only ? [] : models[state.q].answers)].filter((a) => a.option === state.option).map((a) => {
     const g = guess(models[state.q], a.option, a.why);
     return { ...a, g, pile: state.moved[a.id] ?? (g.sure ? g.label : UNSURE) };
   });
@@ -90,7 +90,7 @@ function slipNode(s) {
     return showMarks && s.g.marked[i] ? [joined, el("mark", {}, w)] : [joined + w];
   });
   const open = state.sorted && state.open === s.id;
-  const btn = el("button", { type: "button", ...(state.sorted ? { "aria-expanded": String(open) } : { tabindex: "-1" }), onclick: () => { if (state.sorted) { state.open = open ? null : s.id; draw(true); $("piles").querySelector(`[data-id="${s.id}"] button`)?.focus(); } } }, ...body);
+  const btn = el("button", { type: "button", ...(state.sorted ? { "aria-expanded": String(open) } : { tabindex: "-1" }), onclick: () => { if (state.sorted) { state.open = open ? null : s.id; draw(true); $("piles").querySelector(`[data-id="${s.id}"] button`)?.focus(); } } }, ...(s.name ? [el("b", {}, `${s.name}:`), " "] : []), ...body);
   const node = el("div", { class: `slip${s.id < 0 ? " mine" : ""}`, "data-id": s.id }, btn);
   if (state.sorted && state.raters && s.rater && s.pile !== UNSURE && s.rater !== s.pile) node.append(el("span", { class: "rater" }, `Raters said: ${nameOf(s.rater).toLowerCase()}`));
   if (state.sorted && state.raters && s.rater && s.pile === UNSURE) node.append(el("span", { class: "rater" }, `Raters said: ${nameOf(s.rater).toLowerCase()}`));
@@ -106,7 +106,7 @@ function draw(still = false) {
   const from = new Map([...$("piles").querySelectorAll(".slip")].map((n) => [n.dataset.id, n.getBoundingClientRect()]));
   const all = slips(), key = models[state.q].key[state.option], opt = fromLatex(state.option);
   $("options").replaceChildren(...state.options.map((o) => el("button", { type: "button", "aria-pressed": String(o === state.option), onclick: () => { Object.assign(state, { option: o, sorted: false, open: null }); draw(); } },
-    el("b", {}, ...maths(fromLatex(o))), el("span", {}, plural(models[state.q].answers.filter((a) => a.option === o).length + state.added.filter((a) => a.q === state.q && a.option === o).length, "student")))));
+    el("b", {}, ...maths(fromLatex(o))), el("span", {}, plural((state.only ? 0 : models[state.q].answers.filter((a) => a.option === o).length) + state.added.filter((a) => a.q === state.q && a.option === o).length, "student")))));
 
   const groups = [...Object.keys(info().mistakes), NONE, UNSURE].map((l) => [l, all.filter((s) => s.pile === l)]).filter(([, list]) => list.length);
   const keyName = nameOf(key).toLowerCase();
@@ -117,22 +117,25 @@ function draw(still = false) {
     const same = all.filter((s) => s.pile === key).length;
     $("headline").replaceChildren(key === NONE ? `${plural(all.filter((s) => s.pile !== NONE && s.pile !== UNSURE).length, "reason")} of ${all.length} named a mistake` : `${same} of ${all.length} reasons match the answer key`);
     const unsure = all.filter((s) => s.pile === UNSURE).length;
-    $("sub").textContent = `${unsure ? `${plural(unsure, "reason was", "reasons were")} too unclear to sort, so ${unsure === 1 ? "it is" : "they are"} yours to read. ` : ""}Open any answer to move it.`;
+    $("sub").textContent = `${unsure ? `${plural(unsure, "reason was", "reasons were")} too unclear to sort, so ${unsure === 1 ? "it is" : "they are"} yours to read. ` : ""}The highlighted words pushed hardest toward each group; little words like “the” are left out. Open any answer to move it.`;
   }
   $("sortbtn").textContent = state.sorted ? "Mix them again" : "Sort by reason";
   $("sortbtn").disabled = !all.length;
   $("after").hidden = !state.sorted;
   $("raters").checked = state.raters;
+  $("raters").parentElement.hidden = state.only;
+  $("mine").hidden = !state.added.length;
+  $("only").checked = state.only;
   const rated = all.filter((s) => s.rater && s.pile !== UNSURE && !(s.id in state.moved));
   $("score").textContent = state.sorted && state.raters && rated.length ? `Of the ${rated.length} it sorted, Ask Why differs from the raters on ${rated.filter((s) => s.rater !== s.pile).length}. The answer key differs on ${rated.filter((s) => s.rater !== key).length}.` : "";
 
   $("weaker").hidden = !(state.q === "33472" && state.raters);
   $("piles").className = !all.length ? "" : state.sorted ? "sorted" : "loose";
-  if (!all.length) $("piles").replaceChildren(el("p", {}, "No held-out student gave this answer. Add reasons from your own class below."));
+  if (!all.length) $("piles").replaceChildren(el("p", {}, state.only ? "None of your students are on this answer yet. Add their reasons below." : "No student in the test set gave this answer. Add reasons from your own class below."));
   else if (!state.sorted) $("piles").replaceChildren(...all.map(slipNode));
   else $("piles").replaceChildren(...groups.map(([label, list]) => el("section", { class: `pile${label === UNSURE ? " unsure" : ""}` },
     el("header", {}, el("h2", {}, nameOf(label), el("span", {}, String(list.length))),
-      el("p", {}, label === NONE ? "The raters looked for the mistake itself in the reason, not a hint of it." : label === UNSURE ? "Too close to call." : `${info().mistakes[label][1]}.`)),
+      el("p", {}, label === NONE ? "A hint such as “I just added them” is not enough. In testing, raters did see a mistake in 21 of the 196 answers put here." : label === UNSURE ? "Too close to call." : `${info().mistakes[label][1]}.`)),
     list.map(slipNode))));
 
   $("plan").hidden = !state.sorted;
@@ -144,25 +147,35 @@ function draw(still = false) {
   });
 }
 
+/** "Maya: i added them" gives a name to show and a reason to read. The model never sees the name. */
+function named(line) {
+  const m = line.match(/^(\p{L}[\p{L}'’.-]*(?: \p{L}[\p{L}'’.-]*){0,2})\s*[:\t]\s*(.+)$/u);
+  return m ? { name: m[1], why: m[2] } : { why: line };
+}
+function who(list) {
+  const names = list.filter((s) => s.name).map((s) => s.name);
+  return plural(list.length, "student") + (names.length ? `: ${names.join(", ")}${names.length < list.length ? ` and ${list.length - names.length} without a name` : ""}` : "");
+}
+/** What to do with a group: a first step, and how to tell whether it worked. */
+function step(label) {
+  const m = info().mistakes[label], usual = info().mistakes[models[state.q].key[state.option]], opt = fromLatex(state.option);
+  if (m) return { first: `Teach: ${m[5]}`, then: `Then check: ${m[2]}`, tell: `Right: ${m[3]}. Still there if they write: ${m[4]}` };
+  if (label === UNSURE) return { first: "Read these before the lesson and move each one to a group.", then: "Still can’t tell? Treat it like a reason that doesn’t show a mistake.", tell: "" };
+  if (!usual) return { first: `Don’t reteach yet. Ask them to show how they got ${opt}.`, then: "This wrong answer has no usual mistake to check for.", tell: "" };
+  return { first: "Don’t reteach yet. Ask them to draw this or talk it through:", then: usual[2], tell: `Right: ${usual[3]}. If they write ${usual[4]}, move them to “${usual[0].replace(/[“”]/g, "")}”` };
+}
 function planRow([label, list]) {
-  const m = info().mistakes[label], who = plural(list.length, "student");
-  const expected = info().mistakes[models[state.q].key[state.option]];
-  if (!m && !expected) return el("div", { class: "planrow" }, el("div", {}, el("h3", {}, nameOf(label)), el("p", {}, who)),
-    el("p", { class: "q" }, "Ask: “Show me how you got that.”"), el("p", {}, "This wrong answer has no usual mistake to check for"));
-  if (!m) return el("div", { class: "planrow" }, el("div", {}, el("h3", {}, nameOf(label)), el("p", {}, who)),
-    el("p", { class: "q" }, ...maths(expected[2])), el("p", {}, "Right: ", ...maths(expected[3]), el("br"), `If they write `, ...maths(expected[4]), `, it was “${expected[0].toLowerCase().replace(/[“”]/g, "")}” after all`));
-  return el("div", { class: "planrow" }, el("div", {}, el("h3", {}, m[0]), el("p", {}, who)),
-    el("p", { class: "q" }, ...maths(m[2])), el("p", {}, "Right: ", ...maths(m[3]), el("br"), "Still there if they write: ", ...maths(m[4])));
+  const s = step(label);
+  return el("div", { class: "planrow" }, el("div", {}, el("h3", {}, nameOf(label)), el("p", {}, who(list))),
+    el("div", {}, el("p", { class: "q" }, ...maths(s.first)), el("p", { class: "q" }, ...maths(s.then))), el("p", {}, ...maths(s.tell)));
 }
 function planText() {
   const lines = [`${spoken(info().ask)} (wrong answer: ${spoken(fromLatex(state.option))})`, ""];
-  for (const [label, m] of [...Object.entries(info().mistakes), [NONE], [UNSURE]]) {
+  for (const label of [...Object.keys(info().mistakes), NONE, UNSURE]) {
     const list = slips().filter((s) => s.pile === label);
     if (!list.length) continue;
-    lines.push(`${nameOf(label)}: ${plural(list.length, "student")}`, ...list.map((s) => `  - ${s.why}`));
-    const c = m ?? info().mistakes[models[state.q].key[state.option]];
-    lines.push(c ? `  Check: ${spoken(c[2])}  Right: ${spoken(c[3])}. ${m ? "Still there" : `It was “${c[0].toLowerCase()}”`} if they write: ${spoken(c[4])}` : "  Ask: Show me how you got that.");
-    lines.push("");
+    const s = step(label);
+    lines.push(`${nameOf(label)}: ${plural(list.length, "student")}`, ...list.map((a) => `  - ${a.name ? `${a.name}: ` : ""}${a.why}`), ...[s.first, s.then, s.tell].filter(Boolean).map((x) => `  ${spoken(x)}`), "");
   }
   return lines.join("\n");
 }
@@ -175,11 +188,13 @@ $("add").addEventListener("submit", (e) => {
   e.preventDefault();
   const lines = $("own").value.split("\n").map((s) => s.trim()).filter(Boolean).slice(0, 200);
   if (!lines.length) return $("own").focus();
-  state.added.unshift(...lines.map((why) => ({ id: nextId--, q: state.q, option: state.option, why })));
+  state.added.unshift(...lines.map((line) => ({ id: nextId--, q: state.q, option: state.option, ...named(line) })));
   $("own").value = "";
   draw();
   $("headline").scrollIntoView({ block: "center", behavior: calm.matches ? "auto" : "smooth" });
 });
+$("only").addEventListener("change", (e) => { state.only = e.target.checked; state.open = null; draw(); });
+$("clear").addEventListener("click", () => { Object.assign(state, { added: [], only: false, open: null }); draw(); });
 $("weakbtn").addEventListener("click", async () => { await choose("33474"); state.sorted = true; draw(); });
 $("print").hidden = self !== top; // embedded previews block printing
 $("print").addEventListener("click", () => window.print());
@@ -196,7 +211,7 @@ $("tested").innerHTML = `
 <div class="bars" role="img" aria-label="Out of 282 answers, the answer key 140 and Ask Why 62"><span>Answer key</span><div class="b"></div><b>140 of 282</b><span>Ask Why</span><div class="b us" style="width:44.3%"></div><b>62 of 282</b></div>
 <p>This is where the whole gain comes from. When a reason did show a coded mistake, Ask Why got 63 of 357 wrong and the answer key got 61 wrong, so it is no better at telling one mistake from another. It is better at noticing when the reason does not support the diagnosis.</p>
 <p>Counting every kind of error, Ask Why was wrong on 125 answers and the key on 201. Averaged over the 15 questions that is 42% fewer errors, with a 95% range of 24% to 59%.</p>
-<p>A rule with no model gets part of the way. If you follow the key but say “no mistake” whenever the reason has no number or maths word in it, you get 166 wrong. We picked that rule from 32 on other students’ answers, after the main test.</p>
+<p>A rule with no model gets part of the way, so against it the gain is smaller: 125 wrong instead of 166. If you follow the key but say “no mistake” whenever the reason has no number or maths word in it, you get 166 wrong. We picked that rule from 32 on other students’ answers, after the main test.</p>
 <h2>When it is unsure, it hands the answer back</h2>
 <p>We set the cutoff on other students’ answers, aiming for at most 1 wrong in 10. On the 639 new answers it sorted 480 and got 47 wrong. The key got 111 wrong on those same 480. The other 159 go to the teacher. The cutoff was added after the main test, so treat this as a follow-up result.</p>
 <h2>How many coded answers a new question needs</h2>

@@ -11,6 +11,8 @@ import re
 import sys
 from pathlib import Path
 
+import pandas as pd
+
 sys.path.insert(0, str(Path(__file__).parent))
 from evaluate import OUT, split
 from mistake_finder import NO_NAMED_MISTAKE, load_real
@@ -37,10 +39,16 @@ def main(path):
 
     tried = {(m, n): wrong(learn, m, n) for m in (False, True) for n in range(0, 16)}
     best = min(tried, key=tried.get)
+    cases = pd.read_csv(OUT / "held_out_cases.csv", keep_default_na=False).merge(
+        held[["rowid", "QuestionId", "StudentExplanation"]], on=["rowid", "QuestionId"], validate="1:1")
+    said = [NO_NAMED_MISTAKE if says_nothing(w, *best) else k for w, k in zip(cases.StudentExplanation, cases.key)]
+    bad, none = cases.label != said, cases.label == NO_NAMED_MISTAKE
     out = {"rules_tried": len(tried), "needs_maths_word": best[0], "min_words": best[1],
            "learning_wrong": tried[best], "learning_answers": len(learn),
            "held_out_wrong": wrong(held, *best), "held_out_answers": len(held),
-           "key_alone_held_out_wrong": wrong(held, False, 0)}
+           "key_alone_held_out_wrong": wrong(held, False, 0),
+           "no_mistake_wrong": int(bad[none].sum()), "named_mistake_wrong": int(bad[~none].sum()),
+           "sorted_480_wrong": int(bad[cases.confidence >= 0.71].sum())}
     (OUT / "simple_rules.json").write_text(json.dumps(out, indent=1))
     print(json.dumps(out, indent=1))
 

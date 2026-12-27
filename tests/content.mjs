@@ -25,6 +25,7 @@ let bad = 0; const fail = (m) => { bad++; console.log("FAIL", m); };
 for (const [q, info] of Object.entries(QUESTIONS)) {
   const model = JSON.parse(readFileSync(new URL(`../docs/data/${q}.json`, import.meta.url)));
   for (const m of model.mistakes) if (m !== NONE && !info.mistakes[m]) fail(`${q} has no words for ${m}`);
+  for (const [m, x] of Object.entries(info.mistakes)) if (x.length !== 6 || !x[5]) fail(`${q}|${m} has no teaching step`);
   for (const [m, [, , , right, wrong]] of Object.entries(info.mistakes)) {
     const w = WORK[`${q}|${m}`];
     if (!w) { fail(`${q}|${m} not worked out`); continue; }

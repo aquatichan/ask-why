@@ -33,15 +33,16 @@
     </div>
     <div id="piles"></div>
     <form id="add">
-      <label for="own">Add your own students’ reasons, one per line</label>
-      <textarea id="own" rows="2" placeholder="One reason per line"></textarea>
+      <label for="own">Add your own students’ reasons, one per line, with a name if you like</label>
+      <textarea id="own" rows="2" placeholder="Maya: i added them all up"></textarea>
       <div class="addrow"><button>Add to the class</button><p>They are read in this page and sent nowhere. It matches words, so it can miss a “not”.</p></div>
+    <div id="mine" hidden><label class="check"><input type="checkbox" id="only"> Use only my class</label><button type="button" class="link" id="clear">Remove my class</button></div>
     </form>
     <section id="plan" hidden aria-labelledby="planhead">
-      <div class="planhead"><h2 id="planhead">Next lesson, one check question per group</h2>
+      <div class="planhead"><h2 id="planhead">Next lesson, group by group</h2>
       <div class="planbtns"><button id="copy" type="button">Copy the plan</button><button id="print" type="button">Print</button></div></div>
       <div id="planrows"></div>
-      <p class="small">The check questions were written for this project and have not been tried with students yet.</p>
+      <p class="small">The teaching steps and check questions were written for this project and have not been tried with students yet.</p>
     </section>
   </section>
 </main>

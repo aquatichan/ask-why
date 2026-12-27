@@ -33,9 +33,13 @@ assert.ok((await p.locator(".pile", { hasText: "Added across" }).innerText()).in
 await p.click(".unsure .slip button"); await p.selectOption(".more select", "Adding across");
 assert.match(await p.innerText("#planrows"), /Added across/);
 await p.check("#raters"); assert.match(await p.innerText("#score"), /answer key differs/);
-await p.click("#copy"); assert.match(await p.evaluate(() => navigator.clipboard.readText()), /Added across: \d+ students[\s\S]*Check: 1\/2 \+ 1\/4/);
-await p.click("#weakbtn"); await p.waitForTimeout(200); assert.match(await heading(), /reasons match|named a mistake/);
-await p.selectOption("#pick", "33472"); await p.waitForTimeout(150); await p.click("#sortbtn"); assert.match(await p.locator(".planrow", { hasText: "doesn’t show" }).innerText(), /it was “added across” after all/);
+await p.click("#copy"); assert.match(await p.evaluate(() => navigator.clipboard.readText()), /Added across: \d+ students[\s\S]*Then check: 1\/2 \+ 1\/4/);
+await p.click("#clear"); assert.equal(await p.locator(".slip").count(), before);
+await p.fill("#own", "Maya: i added the tops and then i added the bottoms\nleo b: dunno\nbecause 1+2=3 and 3+5=8"); await p.click(".addrow button"); await p.check("#only");
+assert.equal(await p.locator(".slip").count(), 3); assert.match(await p.innerText("#planrows"), /Maya/); assert.match(await p.innerText("#planrows"), /leo b/);
+assert.ok(!(await p.locator(".slip mark").allInnerTexts()).includes("Maya:"), "a name was read as part of the reason");
+await p.click("#clear"); await p.check("#raters"); await p.click("#weakbtn"); await p.waitForTimeout(200); assert.match(await heading(), /reasons match|named a mistake/);
+await p.selectOption("#pick", "33472"); await p.waitForTimeout(150); await p.click("#sortbtn"); assert.match(await p.locator(".planrow", { hasText: "Reason doesn’t show" }).innerText(), /Don’t reteach yet[\s\S]*move them to “Added across”/);
 await p.click("nav a:last-child"); await p.waitForSelector("#tested h1"); await p.click(".name"); await p.waitForSelector("#sort");
 assert.deepEqual(errors, []);
 console.log("every control works, no errors");

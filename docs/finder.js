@@ -3,7 +3,7 @@
 export const CUTOFF = 0.71; // chosen on learning answers only, see model/evaluate.py
 
 // Little words carry some weight but tell a teacher nothing, so they are never highlighted.
-const PLAIN = new Set("a an and are as at be because but by do for from get gives have i if in is it its me my of on or so that the then there they think this to was we which you your".split(" "));
+const PLAIN = new Set("a an answer and are as at be because but by do for from get gives have i if in is it its me my of on or so that the then there they think this to was we which you your".split(" "));
 
 function count(grams, vocab) {
   const n = new Map();
