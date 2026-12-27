@@ -1,0 +1,10 @@
+{
+ "rules_tried": 32,
+ "needs_maths_word": true,
+ "min_words": 0,
+ "learning_wrong": 2904,
+ "learning_answers": 10645,
+ "held_out_wrong": 166,
+ "held_out_answers": 639,
+ "key_alone_held_out_wrong": 201
+}

@@ -1,0 +1,60 @@
+{
+ "learning_answers": 10645,
+ "learning_students": 8329,
+ "held_out_answers": 639,
+ "held_out_students": 629,
+ "finder_wrong": 125,
+ "key_wrong": 201,
+ "finder_avg_per_question": 0.1846,
+ "key_avg_per_question": 0.3198,
+ "reduction": 0.4227,
+ "reduction_ci": [
+  0.24,
+  0.593
+ ],
+ "refusal": {
+  "cutoff": 0.71,
+  "practice_answered": 0.7461,
+  "answered": 480,
+  "answered_wrong": 47,
+  "key_wrong_on_same": 111,
+  "left_for_teacher": 159
+ },
+ "rater_named_a_mistake": {
+  "answers": 357,
+  "finder_wrong": 63,
+  "key_wrong": 61
+ },
+ "rater_named_none": {
+  "answers": 282,
+  "finder_wrong": 62,
+  "key_wrong": 140
+ },
+ "same_option_different_reason": {
+  "answers": 10645,
+  "not_the_most_common_code": 3285
+ },
+ "learning_curve": {
+  "25": {
+   "finder": 0.3163,
+   "key": 0.3584
+  },
+  "50": {
+   "finder": 0.2837,
+   "key": 0.3418
+  },
+  "100": {
+   "finder": 0.2471,
+   "key": 0.3271
+  },
+  "200": {
+   "finder": 0.229,
+   "key": 0.3203
+  },
+  "400": {
+   "finder": 0.2027,
+   "key": 0.3177
+  }
+ },
+ "learning_curve_questions": 9
+}

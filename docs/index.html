@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Why: sort wrong answers by the reason</title>
+<meta name="description" content="Sorts a class's wrong maths answers by the reason each student wrote, and leaves the unclear ones to the teacher.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231c2b3a'/%3E%3Crect x='6' y='14' width='20' height='9' fill='%23ffe25a'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-weight='600' font-size='19' text-anchor='middle' fill='%231c2b3a'%3E?%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#sort">Ask <mark>Why</mark></a>
+  <nav aria-label="Pages"><a href="#sort">Sort a class</a><a href="#tested">How it was tested</a></nav>
+</header>
+<main id="sort">
+  <aside class="question" aria-label="Question">
+    <label for="pick">Question</label>
+    <select id="pick"></select>
+    <div class="paper"><p id="ask"></p><div id="figure"></div><p class="right">Right answer <b id="right"></b></p></div>
+    <h2>Wrong answer to sort</h2>
+    <div id="options" role="group" aria-label="Wrong answers"></div>
+  </aside>
+  <section class="desk" aria-label="Student answers">
+    <div class="lead">
+      <div><h1 id="headline"></h1><p id="sub"></p></div>
+      <button id="sortbtn" class="main"></button>
+    </div>
+    <div id="after" hidden>
+      <label class="check"><input type="checkbox" id="raters"> Compare with the trained raters</label>
+      <p id="score" role="status"></p>
+      <p class="small" id="weaker" hidden>This is one of its better questions. <button type="button" class="link" id="weakbtn">See one it finds harder</button></p>
+    </div>
+    <div id="piles"></div>
+    <form id="add">
+      <label for="own">Add your own students’ reasons, one per line</label>
+      <textarea id="own" rows="2" placeholder="One reason per line"></textarea>
+      <div class="addrow"><button>Add to the class</button><p>They are read in this page and sent nowhere. It matches words, so it can miss a “not”.</p></div>
+    </form>
+    <section id="plan" hidden aria-labelledby="planhead">
+      <div class="planhead"><h2 id="planhead">Next lesson, one check question per group</h2>
+      <div class="planbtns"><button id="copy" type="button">Copy the plan</button><button id="print" type="button">Print</button></div></div>
+      <div id="planrows"></div>
+      <p class="small">The check questions were written for this project and have not been tried with students yet.</p>
+    </section>
+  </section>
+</main>
+<main id="tested" hidden></main>
+<footer><p>Student answers: <a href="https://github.com/scrosseye/mime_dataset">MIME dataset</a>, Rittle-Johnson and colleagues, 2025, CC BY-NC 4.0. Real students on the Eedi platform, with no names. Figures are redrawn from the dataset’s descriptions. For classroom use, not for grading.</p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

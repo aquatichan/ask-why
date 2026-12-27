@@ -1,0 +1,640 @@
+rowid,QuestionId,MC_Answer,label,guess,confidence,key,finder_wrong,key_wrong
+254,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.6994,Incomplete,False,False
+1450,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.6809,Incomplete,False,True
+433,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.953,Incomplete,False,False
+2058,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9359,Incomplete,False,False
+1208,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.5796,Incomplete,False,True
+2488,31772,\( \frac{3}{6} \),No named misconception,No named misconception,0.6934,WNB,False,True
+168,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.6448,Incomplete,False,False
+93,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.5894,Incomplete,False,True
+639,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.6117,Incomplete,False,False
+572,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.7037,Incomplete,False,True
+683,31772,\( \frac{3}{9} \),No named misconception,Incomplete,0.5229,Incomplete,True,True
+2337,31772,\( \frac{3}{6} \),No named misconception,No named misconception,0.7458,WNB,False,True
+2479,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9677,Incomplete,False,False
+3286,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8984,Incomplete,False,False
+3467,31772,\( \frac{3}{8} \),No named misconception,No named misconception,0.9085,No named misconception,False,False
+2898,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.8023,Incomplete,False,True
+2772,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8031,Incomplete,False,False
+1913,31772,\( \frac{3}{6} \),No named misconception,No named misconception,0.8051,WNB,False,True
+2750,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8475,Incomplete,False,False
+208,31772,\( \frac{3}{9} \),No named misconception,Incomplete,0.9131,Incomplete,True,True
+230,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8686,Incomplete,False,False
+2956,31772,\( \frac{3}{9} \),WNB,Incomplete,0.5515,Incomplete,True,True
+2627,31772,\( \frac{3}{6} \),No named misconception,No named misconception,0.6238,WNB,False,True
+3167,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.5539,Incomplete,False,True
+982,31772,\( \frac{3}{8} \),No named misconception,No named misconception,0.9466,No named misconception,False,False
+3103,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.7772,Incomplete,False,False
+1325,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.91,Incomplete,False,False
+353,31772,\( \frac{3}{9} \),Incomplete,No named misconception,0.4704,Incomplete,True,False
+1265,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9872,Incomplete,False,False
+2202,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9522,Incomplete,False,False
+2009,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9519,Incomplete,False,False
+2894,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8686,Incomplete,False,False
+1890,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9417,Incomplete,False,False
+2975,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.7784,Incomplete,False,False
+3773,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.951,Incomplete,False,False
+3916,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.6125,Incomplete,False,False
+3181,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.6084,Incomplete,False,False
+3470,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9593,Incomplete,False,False
+1063,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9126,Incomplete,False,False
+2529,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.5151,Incomplete,False,False
+1565,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.8287,Incomplete,False,True
+784,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.5134,Incomplete,False,False
+3089,31772,\( \frac{3}{9} \),Incomplete,No named misconception,0.7502,Incomplete,True,False
+3364,31772,\( \frac{3}{6} \),WNB,WNB,0.9566,WNB,False,False
+446,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9523,Incomplete,False,False
+167,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.7384,Incomplete,False,False
+667,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.5491,Incomplete,False,True
+1533,31772,\( \frac{3}{6} \),No named misconception,No named misconception,0.8604,WNB,False,True
+3006,31772,\( \frac{3}{6} \),Incomplete,No named misconception,0.6172,WNB,True,True
+1538,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9331,Incomplete,False,False
+2735,31772,\( \frac{3}{9} \),Incomplete,No named misconception,0.5078,Incomplete,True,False
+2036,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.6654,Incomplete,False,True
+3437,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8991,Incomplete,False,False
+1874,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.8596,Incomplete,False,True
+2798,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.4955,Incomplete,False,False
+31,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8416,Incomplete,False,False
+3740,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9035,Incomplete,False,False
+828,31772,\( \frac{3}{6} \),WNB,No named misconception,0.4867,WNB,True,False
+935,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8881,Incomplete,False,False
+2684,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8773,Incomplete,False,False
+223,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9265,Incomplete,False,False
+2389,31772,\( \frac{3}{6} \),No named misconception,No named misconception,0.8671,WNB,False,True
+1636,31772,\( \frac{3}{6} \),WNB,WNB,0.5773,WNB,False,False
+2729,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9179,Incomplete,False,False
+3498,31772,\( \frac{3}{9} \),No named misconception,Incomplete,0.6575,Incomplete,True,True
+3864,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8391,Incomplete,False,False
+2688,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9391,Incomplete,False,False
+2958,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.7259,Incomplete,False,False
+3601,31772,\( \frac{3}{8} \),No named misconception,No named misconception,0.9857,No named misconception,False,False
+2654,31772,\( \frac{3}{9} \),No named misconception,Incomplete,0.7484,Incomplete,True,True
+1005,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.92,Incomplete,False,False
+1341,31772,\( \frac{3}{9} \),No named misconception,Incomplete,0.6758,Incomplete,True,True
+590,31772,\( \frac{3}{9} \),No named misconception,Incomplete,0.924,Incomplete,True,True
+2914,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.7965,Incomplete,False,False
+1557,31772,\( \frac{3}{6} \),No named misconception,No named misconception,0.8171,WNB,False,True
+3628,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8849,Incomplete,False,False
+2844,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9103,Incomplete,False,False
+1701,31772,\( \frac{3}{9} \),No named misconception,Incomplete,0.5878,Incomplete,True,True
+1150,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.8155,Incomplete,False,True
+3809,31772,\( \frac{3}{9} \),No named misconception,Incomplete,0.567,Incomplete,True,True
+3757,31772,\( \frac{3}{8} \),No named misconception,No named misconception,0.9015,No named misconception,False,False
+2893,31772,\( \frac{3}{8} \),No named misconception,No named misconception,0.8986,No named misconception,False,False
+2484,31772,\( \frac{3}{6} \),WNB,No named misconception,0.6198,WNB,True,False
+3644,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.5691,Incomplete,False,True
+675,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.6814,Incomplete,False,False
+1601,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9516,Incomplete,False,False
+3083,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9488,Incomplete,False,False
+1579,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.946,Incomplete,False,False
+2130,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9143,Incomplete,False,False
+1815,31772,\( \frac{3}{9} \),Incomplete,No named misconception,0.7722,Incomplete,True,False
+2543,31772,\( \frac{3}{9} \),No named misconception,No named misconception,0.969,Incomplete,False,True
+3194,31772,\( \frac{3}{9} \),Incomplete,No named misconception,0.562,Incomplete,True,False
+2380,31772,\( \frac{3}{9} \),WNB,Incomplete,0.3905,Incomplete,True,True
+979,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9551,Incomplete,False,False
+3896,31772,\( \frac{3}{9} \),No named misconception,Incomplete,0.6547,Incomplete,True,True
+1889,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.9223,Incomplete,False,False
+2186,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.7472,Incomplete,False,False
+597,31772,\( \frac{3}{9} \),Incomplete,Incomplete,0.8072,Incomplete,False,False
+890,31774,\( \frac{1}{3} \),No named misconception,No named misconception,0.8139,No named misconception,False,False
+1887,31774,\( 3 \),Mult,Mult,0.5825,Mult,False,False
+3542,31774,\( 3 \),No named misconception,No named misconception,0.6419,Mult,False,True
+1923,31774,\( 3 \),Mult,Mult,0.9695,Mult,False,False
+3434,31774,\( 3 \),No named misconception,No named misconception,0.5014,Mult,False,True
+2522,31774,\( 3 \),No named misconception,No named misconception,0.4086,Mult,False,True
+2245,31774,\( 3 \),Mult,Mult,0.8687,Mult,False,False
+2830,31774,\( 3 \),No named misconception,No named misconception,0.3781,Mult,False,True
+3062,31774,\( 3 \),No named misconception,No named misconception,0.686,Mult,False,True
+2027,31774,\( 3 \),SwapDividend,No named misconception,0.5623,Mult,True,True
+2448,31774,\( 3 \),FlipChange,No named misconception,0.4162,Mult,True,True
+326,31774,\( 3 \),SwapDividend,SwapDividend,0.4403,Mult,False,True
+1619,31774,\( 3 \),Mult,Mult,0.9153,Mult,False,False
+818,31774,\( \frac{1}{3} \),SwapDividend,SwapDividend,0.4653,No named misconception,False,True
+955,31774,\( \frac{1}{3} \),No named misconception,SwapDividend,0.4851,No named misconception,True,False
+871,31774,\( \frac{6}{2} \),Mult,No named misconception,0.7473,No named misconception,True,True
+2224,31774,\( 3 \),Mult,Mult,0.3975,Mult,False,False
+2762,31774,\( \frac{6}{2} \),No named misconception,No named misconception,0.9497,No named misconception,False,False
+1165,31774,\( 3 \),Mult,Mult,0.9684,Mult,False,False
+243,31774,\( 3 \),Mult,Mult,0.9684,Mult,False,False
+3408,31774,\( 3 \),FlipChange,SwapDividend,0.3753,Mult,True,True
+3388,31774,\( \frac{1}{3} \),No named misconception,No named misconception,0.5242,No named misconception,False,False
+1809,31774,\( 3 \),Mult,Mult,0.9243,Mult,False,False
+482,31774,\( 3 \),No named misconception,No named misconception,0.6965,Mult,False,True
+1994,31774,\( \frac{1}{3} \),Mult,Mult,0.7238,No named misconception,False,True
+2303,31774,\( 3 \),Mult,Mult,0.9364,Mult,False,False
+1786,31774,\( \frac{6}{2} \),No named misconception,No named misconception,0.88,No named misconception,False,False
+849,31774,\( \frac{1}{3} \),No named misconception,No named misconception,0.4197,No named misconception,False,False
+2221,31774,\( 3 \),No named misconception,SwapDividend,0.6107,Mult,True,True
+3072,31774,\( 3 \),Mult,Mult,0.9684,Mult,False,False
+3263,31774,\( \frac{6}{2} \),SwapDividend,No named misconception,0.6913,No named misconception,True,True
+368,31774,\( \frac{1}{3} \),No named misconception,No named misconception,0.8975,No named misconception,False,False
+856,31774,\( \frac{6}{2} \),Mult,No named misconception,0.8403,No named misconception,True,True
+1522,31774,\( 3 \),Mult,Mult,0.9442,Mult,False,False
+2686,31777,\( 60 \),No named misconception,No named misconception,0.8971,No named misconception,False,False
+406,31777,\( 48 \),Wrong Fraction,Wrong Fraction,0.9203,Wrong Fraction,False,False
+213,31777,\( 48 \),Wrong Fraction,Wrong Fraction,0.8117,Wrong Fraction,False,False
+2984,31777,\( 48 \),No named misconception,Wrong Fraction,0.6485,Wrong Fraction,True,True
+1130,31777,\( 48 \),Wrong Fraction,Wrong Fraction,0.9174,Wrong Fraction,False,False
+1671,31777,\( 60 \),No named misconception,No named misconception,0.9885,No named misconception,False,False
+2328,31777,\( 48 \),Wrong Fraction,Wrong Fraction,0.9899,Wrong Fraction,False,False
+1901,31777,\( 60 \),No named misconception,No named misconception,0.8687,No named misconception,False,False
+938,31777,\( 60 \),No named misconception,No named misconception,0.8226,No named misconception,False,False
+1260,31777,\( 24 \),No named misconception,No named misconception,0.9679,No named misconception,False,False
+762,31777,\( 60 \),No named misconception,No named misconception,0.9548,No named misconception,False,False
+619,31777,\( 48 \),Wrong Fraction,Wrong Fraction,0.8988,Wrong Fraction,False,False
+2209,31777,\( 60 \),No named misconception,Irrelevant,0.4982,No named misconception,True,False
+1568,31777,\( 48 \),Wrong Fraction,Wrong Fraction,0.9826,Wrong Fraction,False,False
+2851,31777,\( 48 \),Wrong Fraction,Wrong Fraction,0.9925,Wrong Fraction,False,False
+1358,31777,\( 24 \),No named misconception,No named misconception,0.9582,No named misconception,False,False
+559,31777,\( 60 \),No named misconception,No named misconception,0.9178,No named misconception,False,False
+3260,31777,\( 48 \),No named misconception,No named misconception,0.9614,Wrong Fraction,False,True
+2101,31777,\( 60 \),No named misconception,No named misconception,0.9843,No named misconception,False,False
+667,31777,\( 60 \),No named misconception,No named misconception,0.9617,No named misconception,False,False
+1309,31777,\( 48 \),Wrong Fraction,Wrong Fraction,0.9206,Wrong Fraction,False,False
+2198,31778,\( 4 \),No named misconception,Additive,0.9054,Additive,True,True
+716,31778,\( 3 \),No named misconception,No named misconception,0.73,Irrelevant,False,True
+1549,31778,\( 3 \),No named misconception,No named misconception,0.9032,Irrelevant,False,True
+610,31778,\( 4 \),Additive,Additive,0.8352,Additive,False,False
+765,31778,\( 4 \),Additive,Additive,0.9782,Additive,False,False
+1204,31778,\( 4 \),Additive,Additive,0.9322,Additive,False,False
+1032,31778,\( 3 \),No named misconception,No named misconception,0.719,Irrelevant,False,True
+135,31778,\( 4 \),Additive,Additive,0.7089,Additive,False,False
+831,31778,\( 3 \),Irrelevant,Irrelevant,0.974,Irrelevant,False,False
+1631,31778,\( 3 \),No named misconception,No named misconception,0.9141,Irrelevant,False,True
+1885,31778,\( 9 \),WNB,No named misconception,0.9616,No named misconception,True,True
+2235,31778,\( 3 \),No named misconception,No named misconception,0.9506,Irrelevant,False,True
+2875,31778,\( 3 \),Irrelevant,Irrelevant,0.998,Irrelevant,False,False
+1938,31778,\( 3 \),No named misconception,Irrelevant,0.9642,Irrelevant,True,True
+428,31778,\( 4 \),Additive,Additive,0.9471,Additive,False,False
+2577,31778,\( 3 \),Irrelevant,Irrelevant,0.9973,Irrelevant,False,False
+2024,31778,\( 3 \),Irrelevant,Irrelevant,0.9897,Irrelevant,False,False
+2000,31778,\( 3 \),Irrelevant,Irrelevant,0.9705,Irrelevant,False,False
+590,31778,\( 4 \),Additive,Additive,0.9946,Additive,False,False
+176,31778,\( 4 \),Additive,Additive,0.9639,Additive,False,False
+2688,31778,\( 4 \),No named misconception,No named misconception,0.6379,Additive,False,True
+6591,31778,\( 3 \),Irrelevant,Irrelevant,0.989,Irrelevant,False,False
+1115,31778,\( 4 \),Additive,Additive,0.9821,Additive,False,False
+1300,31778,\( 3 \),Irrelevant,Irrelevant,0.9395,Irrelevant,False,False
+482,31778,\( 4 \),Additive,Additive,0.9898,Additive,False,False
+6687,31778,\( 3 \),Irrelevant,Irrelevant,0.9793,Irrelevant,False,False
+2062,31778,\( 4 \),Additive,Additive,0.9975,Additive,False,False
+2330,31778,\( 3 \),No named misconception,No named misconception,0.9724,Irrelevant,False,True
+1734,31778,\( 4 \),Additive,Additive,0.9813,Additive,False,False
+6557,31778,\( 4 \),No named misconception,No named misconception,0.9134,Additive,False,True
+2659,31778,\( 4 \),Additive,Additive,0.9927,Additive,False,False
+1301,31778,\( 4 \),Additive,Additive,0.6719,Additive,False,False
+354,31778,\( 3 \),Irrelevant,Irrelevant,0.949,Irrelevant,False,False
+2535,31778,\( 3 \),Irrelevant,Irrelevant,0.9738,Irrelevant,False,False
+1618,31778,\( 4 \),Additive,Additive,0.9943,Additive,False,False
+824,31778,\( 4 \),Additive,Additive,0.9777,Additive,False,False
+917,31778,\( 3 \),No named misconception,No named misconception,0.924,Irrelevant,False,True
+3308,31778,\( 3 \),No named misconception,No named misconception,0.7439,Irrelevant,False,True
+2217,31778,\( 4 \),Additive,Additive,0.6456,Additive,False,False
+2458,31778,\( 4 \),Additive,Additive,0.9947,Additive,False,False
+2223,31778,\( 4 \),Additive,Additive,0.9361,Additive,False,False
+401,31778,\( 4 \),Additive,Additive,0.8996,Additive,False,False
+3083,31778,\( 4 \),Additive,Additive,0.9155,Additive,False,False
+6660,31778,\( 4 \),Additive,Additive,0.9998,Additive,False,False
+1853,31778,\( 4 \),Additive,Additive,0.9672,Additive,False,False
+1282,31778,\( 4 \),Additive,Additive,0.9919,Additive,False,False
+248,31778,\( 4 \),Additive,Additive,0.9492,Additive,False,False
+2172,31778,\( 3 \),No named misconception,Irrelevant,0.6006,Irrelevant,True,True
+3215,31778,\( 9 \),No named misconception,No named misconception,0.7486,No named misconception,False,False
+2210,31778,\( 4 \),Irrelevant,Additive,0.8476,Additive,True,True
+2851,31778,\( 4 \),Additive,Additive,0.9823,Additive,False,False
+1606,31778,\( 3 \),Irrelevant,Irrelevant,0.9351,Irrelevant,False,False
+717,31778,\( 3 \),Additive,Irrelevant,0.6468,Irrelevant,True,True
+1490,31778,\( 9 \),No named misconception,No named misconception,0.8783,No named misconception,False,False
+1961,31778,\( 3 \),Irrelevant,No named misconception,0.504,Irrelevant,True,False
+1907,31778,\( 4 \),Additive,Additive,0.9939,Additive,False,False
+2129,31778,\( 4 \),No named misconception,Additive,0.8079,Additive,True,True
+137,31778,\( 9 \),No named misconception,No named misconception,0.8573,No named misconception,False,False
+2059,31778,\( 4 \),Additive,Additive,0.9992,Additive,False,False
+2827,31778,\( 4 \),Additive,Additive,0.9951,Additive,False,False
+1418,31778,\( 3 \),No named misconception,No named misconception,0.9524,Irrelevant,False,True
+6724,31778,\( 9 \),No named misconception,No named misconception,0.7554,No named misconception,False,False
+6701,31778,\( 3 \),Irrelevant,Irrelevant,0.9154,Irrelevant,False,False
+2092,32829,\( 4 \),Not variable,Not variable,0.9997,Not variable,False,False
+257,32829,\( 4 \),Not variable,Not variable,0.9124,Not variable,False,False
+1841,32829,\( 4 \),No named misconception,Not variable,0.9528,Not variable,True,True
+1547,32829,\( 48 \),No named misconception,No named misconception,0.65,Inverse operation,False,True
+2106,32829,\( 48 \),Inverse operation,Inverse operation,0.8923,Inverse operation,False,False
+2500,32829,\( 22 \),Adding terms,Adding terms,0.9828,Adding terms,False,False
+1570,32829,\( 22 \),Adding terms,Adding terms,0.9726,Adding terms,False,False
+141,32829,\( 4 \),No named misconception,Not variable,0.6512,Not variable,True,True
+867,32829,\( 22 \),Adding terms,Adding terms,0.9921,Adding terms,False,False
+2481,32829,\( 4 \),No named misconception,No named misconception,0.8643,Not variable,False,True
+1200,32829,\( 4 \),No named misconception,Not variable,0.9944,Not variable,True,True
+603,32829,\( 48 \),No named misconception,No named misconception,0.9949,Inverse operation,False,True
+1607,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9997,Duplication,False,False
+1935,32833,\( 5 \frac{2}{3} \),No named misconception,No named misconception,0.9998,No named misconception,False,False
+1650,32833,\( \frac{2}{15} \),Inversion,Inversion,0.8172,Inversion,False,False
+1695,32833,\( \frac{2}{15} \),No named misconception,No named misconception,0.9086,Inversion,False,True
+1682,32833,\( \frac{2}{15} \),Inversion,Inversion,0.9816,Inversion,False,False
+118,32833,\( \frac{10}{15} \),Duplication,Duplication,1.0,Duplication,False,False
+582,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9997,Duplication,False,False
+453,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9915,Duplication,False,False
+141,32833,\( \frac{10}{15} \),No named misconception,No named misconception,0.9017,Duplication,False,True
+1819,32833,\( \frac{2}{15} \),Inversion,Inversion,0.9986,Inversion,False,False
+1692,32833,\( \frac{10}{15} \),No named misconception,Duplication,0.9254,Duplication,True,True
+221,32833,\( \frac{10}{15} \),No named misconception,Duplication,0.998,Duplication,True,True
+1596,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9998,Duplication,False,False
+481,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9989,Duplication,False,False
+6,32833,\( \frac{2}{15} \),Inversion,Inversion,0.9999,Inversion,False,False
+2243,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9783,Duplication,False,False
+1340,32833,\( \frac{2}{15} \),Inversion,No named misconception,0.5099,Inversion,True,False
+2473,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9998,Duplication,False,False
+150,32833,\( \frac{2}{15} \),Inversion,Inversion,0.9896,Inversion,False,False
+2049,32833,\( \frac{2}{15} \),Inversion,Inversion,0.8806,Inversion,False,False
+1630,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9947,Duplication,False,False
+880,32833,\( \frac{2}{15} \),Inversion,Inversion,0.9762,Inversion,False,False
+905,32833,\( \frac{10}{15} \),No named misconception,Duplication,0.8898,Duplication,True,True
+2150,32833,\( 5 \frac{2}{3} \),No named misconception,No named misconception,0.9274,No named misconception,False,False
+237,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9955,Duplication,False,False
+1504,32833,\( \frac{10}{15} \),No named misconception,Duplication,0.9624,Duplication,True,True
+1065,32833,\( \frac{10}{15} \),Duplication,Duplication,0.9615,Duplication,False,False
+1100,32835,\( 6.079 \),No named misconception,No named misconception,0.8463,No named misconception,False,False
+1715,32835,\( 6.0001 \),Longer is bigger,No named misconception,0.5478,No named misconception,True,True
+897,32835,\( 6 \),No named misconception,Whole numbers larger,0.5091,Whole numbers larger,True,True
+426,32835,\( 6 \),No named misconception,No named misconception,0.8776,Whole numbers larger,False,True
+1820,32835,\( 6 \),Whole numbers larger,Whole numbers larger,0.7596,Whole numbers larger,False,False
+500,32835,\( 6 \),Whole numbers larger,Whole numbers larger,0.714,Whole numbers larger,False,False
+2087,32835,\( 6.079 \),No named misconception,No named misconception,0.8264,No named misconception,False,False
+462,32835,\( 6 \),Whole numbers larger,Whole numbers larger,0.978,Whole numbers larger,False,False
+2563,32835,\( 6 \),No named misconception,No named misconception,0.6231,Whole numbers larger,False,True
+2659,32835,\( 6.0001 \),No named misconception,No named misconception,0.7513,No named misconception,False,False
+365,33471,\( 9 \),No named misconception,No named misconception,0.9603,Wrong fraction,False,True
+1122,33471,\( 8 \),No named misconception,No named misconception,0.9971,No named misconception,False,False
+1098,33471,\( 9 \),Wrong fraction,Wrong fraction,0.9836,Wrong fraction,False,False
+1560,33471,\( 9 \),Wrong fraction,Wrong fraction,0.9997,Wrong fraction,False,False
+1294,33471,\( 9 \),No named misconception,No named misconception,0.9836,Wrong fraction,False,True
+1011,33471,\( 9 \),Wrong fraction,Wrong fraction,0.9745,Wrong fraction,False,False
+174,33471,\( 9 \),No named misconception,No named misconception,0.9875,Wrong fraction,False,True
+1886,33472,\( \frac{3}{8} \),No named misconception,No named misconception,0.7371,Adding across,False,True
+3013,33472,\( \frac{3}{15} \),No named misconception,No named misconception,0.8,Denominator-only change,False,True
+417,33472,\( \frac{3}{15} \),Denominator-only change,Denominator-only change,0.993,Denominator-only change,False,False
+1296,33472,\( \frac{3}{8} \),Adding across,Adding across,0.9864,Adding across,False,False
+1969,33472,\( \frac{3}{15} \),Denominator-only change,Denominator-only change,0.9118,Denominator-only change,False,False
+1066,33472,\( \frac{3}{8} \),No named misconception,No named misconception,0.9464,Adding across,False,True
+2149,33472,\( \frac{3}{8} \),Adding across,Adding across,0.6951,Adding across,False,False
+3059,33472,\( \frac{11}{30} \),No named misconception,No named misconception,0.9826,No named misconception,False,False
+63,33472,\( \frac{11}{30} \),No named misconception,No named misconception,0.9852,No named misconception,False,False
+403,33472,\( \frac{3}{8} \),No named misconception,No named misconception,0.9193,Adding across,False,True
+257,33472,\( \frac{3}{15} \),Denominator-only change,No named misconception,0.7351,Denominator-only change,True,False
+1581,33472,\( \frac{3}{8} \),Adding across,Adding across,0.9924,Adding across,False,False
+1032,33472,\( \frac{3}{8} \),Adding across,Adding across,0.9924,Adding across,False,False
+75,33472,\( \frac{3}{8} \),Adding across,Adding across,0.9937,Adding across,False,False
+639,33472,\( \frac{3}{15} \),No named misconception,No named misconception,0.9656,Denominator-only change,False,True
+739,33472,\( \frac{3}{8} \),Adding across,Adding across,0.9522,Adding across,False,False
+757,33472,\( \frac{3}{8} \),Adding across,Adding across,0.988,Adding across,False,False
+1377,33472,\( \frac{3}{15} \),No named misconception,No named misconception,0.6577,Denominator-only change,False,True
+2628,33472,\( \frac{3}{15} \),Denominator-only change,Denominator-only change,0.8742,Denominator-only change,False,False
+2966,33472,\( \frac{3}{8} \),Adding across,Adding across,0.6524,Adding across,False,False
+2243,33472,\( \frac{11}{30} \),Incorrect equivalent fraction addition,No named misconception,0.8328,No named misconception,True,True
+2840,33472,\( \frac{3}{8} \),Adding across,Adding across,0.7803,Adding across,False,False
+2519,33472,\( \frac{3}{15} \),Denominator-only change,No named misconception,0.8887,Denominator-only change,True,False
+1240,33472,\( \frac{3}{8} \),No named misconception,No named misconception,0.7924,Adding across,False,True
+3026,33472,\( \frac{3}{15} \),No named misconception,No named misconception,0.8617,Denominator-only change,False,True
+2750,33472,\( \frac{3}{15} \),No named misconception,No named misconception,0.9495,Denominator-only change,False,True
+932,33472,\( \frac{3}{15} \),Denominator-only change,Denominator-only change,0.9917,Denominator-only change,False,False
+3129,33472,\( \frac{3}{15} \),No named misconception,Denominator-only change,0.6511,Denominator-only change,True,True
+2784,33472,\( \frac{11}{30} \),No named misconception,No named misconception,0.8791,No named misconception,False,False
+602,33472,\( \frac{3}{8} \),Adding across,No named misconception,0.4972,Adding across,True,False
+1582,33472,\( \frac{3}{8} \),Adding across,Adding across,0.9981,Adding across,False,False
+1716,33472,\( \frac{3}{15} \),No named misconception,Denominator-only change,0.9201,Denominator-only change,True,True
+2397,33472,\( \frac{3}{15} \),No named misconception,No named misconception,0.7205,Denominator-only change,False,True
+485,33472,\( \frac{11}{30} \),No named misconception,No named misconception,0.9575,No named misconception,False,False
+2049,33472,\( \frac{11}{30} \),No named misconception,No named misconception,0.9981,No named misconception,False,False
+384,33472,\( \frac{3}{8} \),No named misconception,No named misconception,0.907,Adding across,False,True
+1786,33472,\( \frac{3}{15} \),No named misconception,No named misconception,0.9664,Denominator-only change,False,True
+1739,33472,\( \frac{3}{8} \),No named misconception,No named misconception,0.9359,Adding across,False,True
+1272,33472,\( \frac{3}{8} \),No named misconception,No named misconception,0.8357,Adding across,False,True
+531,33472,\( \frac{11}{30} \),No named misconception,No named misconception,0.9563,No named misconception,False,False
+2357,33472,\( \frac{3}{15} \),No named misconception,No named misconception,0.88,Denominator-only change,False,True
+1979,33472,\( \frac{11}{30} \),No named misconception,No named misconception,0.9219,No named misconception,False,False
+422,33472,\( \frac{11}{30} \),No named misconception,No named misconception,0.9514,No named misconception,False,False
+1253,33472,\( \frac{3}{8} \),No named misconception,No named misconception,0.9598,Adding across,False,True
+116,33472,\( \frac{3}{15} \),No named misconception,Denominator-only change,0.9526,Denominator-only change,True,True
+2610,33472,\( \frac{3}{15} \),Denominator-only change,Denominator-only change,0.9935,Denominator-only change,False,False
+2752,33472,\( \frac{3}{8} \),Adding across,Adding across,0.9309,Adding across,False,False
+2992,33472,\( \frac{3}{15} \),Denominator-only change,Denominator-only change,0.9011,Denominator-only change,False,False
+2270,33472,\( \frac{3}{8} \),Adding across,Adding across,0.8666,Adding across,False,False
+1583,33472,\( \frac{3}{8} \),Adding across,Adding across,0.9946,Adding across,False,False
+421,33472,\( \frac{3}{15} \),Denominator-only change,Denominator-only change,0.9804,Denominator-only change,False,False
+2826,33472,\( \frac{3}{15} \),Denominator-only change,Denominator-only change,0.9421,Denominator-only change,False,False
+962,33472,\( \frac{3}{8} \),No named misconception,No named misconception,0.9739,Adding across,False,True
+3078,33472,\( \frac{3}{15} \),No named misconception,No named misconception,0.6213,Denominator-only change,False,True
+2279,33472,\( \frac{3}{15} \),Denominator-only change,Denominator-only change,0.9615,Denominator-only change,False,False
+1981,33472,\( \frac{3}{15} \),No named misconception,Denominator-only change,0.533,Denominator-only change,True,True
+1377,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.5012,Subtraction,False,False
+762,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,Subtraction,0.5924,Subtraction,True,True
+706,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.9239,Subtraction,False,False
+573,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.9891,Subtraction,False,False
+1656,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.8539,Subtraction,False,False
+97,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.8897,Subtraction,False,False
+1058,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.6613,Subtraction,False,False
+1209,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.8942,Subtraction,False,False
+555,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,No named misconception,0.5619,Subtraction,True,False
+757,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,No named misconception,0.6265,Subtraction,False,True
+926,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.985,Subtraction,False,False
+1060,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.8181,Subtraction,False,False
+1110,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,No named misconception,0.6565,Subtraction,True,False
+1477,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.9583,Subtraction,False,False
+1797,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,No named misconception,0.8039,Subtraction,True,False
+1833,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,No named misconception,0.6233,Subtraction,True,False
+1902,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,No named misconception,0.6563,Subtraction,True,False
+1892,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.9636,Subtraction,False,False
+1939,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.9395,Subtraction,False,False
+1458,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,No named misconception,0.8941,Subtraction,False,True
+1821,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,No named misconception,0.5946,Subtraction,False,True
+525,33474,\( \frac{2}{3} \div \frac{1}{3} \),No named misconception,Division,0.7408,No named misconception,True,False
+1672,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,No named misconception,0.8765,Subtraction,False,True
+939,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,No named misconception,0.718,Subtraction,True,False
+864,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.7534,Subtraction,False,False
+1684,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.9441,Subtraction,False,False
+1702,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.7444,Subtraction,False,False
+1904,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,No named misconception,0.9303,Subtraction,False,True
+900,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,Subtraction,0.5051,Subtraction,True,True
+1585,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,Subtraction,0.6053,Subtraction,True,True
+155,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,Subtraction,0.6841,Subtraction,True,True
+480,33474,\( \frac{1}{3}+\frac{2}{3} \),No named misconception,No named misconception,0.9731,No named misconception,False,False
+1053,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,Subtraction,0.6528,Subtraction,True,True
+1987,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.974,Subtraction,False,False
+725,33474,\( \frac{2}{3} \div \frac{1}{3} \),No named misconception,No named misconception,0.86,No named misconception,False,False
+1449,33474,\( \frac{2}{3}-\frac{1}{3} \),Subtraction,Subtraction,0.9784,Subtraction,False,False
+960,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,No named misconception,0.7984,Subtraction,False,True
+1813,33474,\( \frac{2}{3}-\frac{1}{3} \),No named misconception,Subtraction,0.5239,Subtraction,True,True
+1165,33474,\( \frac{2}{3} \div \frac{1}{3} \),No named misconception,No named misconception,0.9117,No named misconception,False,False
+695,76870,Not enough information,No named misconception,No named misconception,0.6481,Unknowable,False,True
+601,76870,Not enough information,Unknowable,Unknowable,0.9997,Unknowable,False,False
+304,76870,\( 5 \),No named misconception,No named misconception,0.7418,No named misconception,False,False
+135,76870,Not enough information,Unknowable,Unknowable,0.9993,Unknowable,False,False
+803,76870,\( 6 \),No named misconception,No named misconception,0.9926,No named misconception,False,False
+738,76870,\( 5 \),Definition,Interior,0.9728,No named misconception,True,True
+29,76870,Not enough information,No named misconception,Definition,0.6252,Unknowable,True,True
+132,76870,\( 6 \),No named misconception,No named misconception,0.9994,No named misconception,False,False
+202,76870,Not enough information,Unknowable,Unknowable,0.9999,Unknowable,False,False
+637,76870,Not enough information,No named misconception,No named misconception,0.4854,Unknowable,False,True
+710,76870,\( 6 \),Definition,Definition,0.986,No named misconception,False,True
+722,76870,Not enough information,Unknowable,Unknowable,0.9985,Unknowable,False,False
+895,76870,Not enough information,Unknowable,No named misconception,0.6619,Unknowable,True,False
+1030,76870,Not enough information,Unknowable,No named misconception,0.6062,Unknowable,True,False
+623,76870,Not enough information,Unknowable,Unknowable,0.8505,Unknowable,False,False
+916,76870,Not enough information,No named misconception,Unknowable,0.5318,Unknowable,True,True
+120,76870,Not enough information,Unknowable,Unknowable,0.9922,Unknowable,False,False
+632,76870,\( 5 \),No named misconception,No named misconception,0.9436,No named misconception,False,False
+845,76870,\( 5 \),No named misconception,No named misconception,0.9827,No named misconception,False,False
+829,76870,Not enough information,Unknowable,Unknowable,0.9787,Unknowable,False,False
+1023,76870,Not enough information,Unknowable,No named misconception,0.5358,Unknowable,True,False
+970,76870,Not enough information,Unknowable,Unknowable,1.0,Unknowable,False,False
+813,76870,\( 5 \),Interior,Interior,0.9863,No named misconception,False,True
+455,76870,\( 6 \),No named misconception,No named misconception,0.9966,No named misconception,False,False
+677,76870,Not enough information,No named misconception,No named misconception,0.8773,Unknowable,False,True
+401,76870,Not enough information,Unknowable,Unknowable,0.854,Unknowable,False,False
+190,76870,\( 5 \),Definition,No named misconception,0.9977,No named misconception,True,True
+821,76870,Not enough information,Unknowable,No named misconception,0.6201,Unknowable,True,False
+761,76870,Not enough information,Unknowable,Unknowable,0.9937,Unknowable,False,False
+725,76870,\( 6 \),No named misconception,No named misconception,0.9951,No named misconception,False,False
+578,76870,\( 6 \),No named misconception,No named misconception,0.9849,No named misconception,False,False
+1013,76870,\( 6 \),No named misconception,No named misconception,0.9913,No named misconception,False,False
+913,76870,Not enough information,No named misconception,No named misconception,0.5639,Unknowable,False,True
+907,76870,Not enough information,No named misconception,Unknowable,0.8676,Unknowable,True,True
+212,76870,\( 5 \),Interior,Interior,0.9238,No named misconception,False,True
+508,76870,Not enough information,Unknowable,Unknowable,0.9503,Unknowable,False,False
+157,89443,\( 3 \),No named misconception,No named misconception,0.9003,Positive,False,True
+2518,89443,\( -13 \),No named misconception,No named misconception,0.7301,No named misconception,False,False
+1081,89443,\( 3 \),Positive,Positive,0.9337,Positive,False,False
+1310,89443,\( 3 \),No named misconception,No named misconception,0.9948,Positive,False,True
+1381,89443,\( -13 \),No named misconception,No named misconception,0.9955,No named misconception,False,False
+2056,89443,\( 3 \),Positive,Positive,0.7945,Positive,False,False
+25,89443,\( 13 \),No named misconception,No named misconception,0.8819,Positive,False,True
+1649,89443,\( -13 \),No named misconception,No named misconception,0.9891,No named misconception,False,False
+816,89443,\( 13 \),Positive,Positive,0.9327,Positive,False,False
+1648,89443,\( 3 \),Positive,Positive,0.9642,Positive,False,False
+1718,89443,\( 13 \),Positive,Positive,0.9837,Positive,False,False
+1841,89443,\( -13 \),Tacking,No named misconception,0.6475,No named misconception,True,True
+2042,89443,\( 13 \),Positive,Positive,0.9334,Positive,False,False
+2205,89443,\( 13 \),Positive,Positive,0.9604,Positive,False,False
+708,89443,\( -13 \),No named misconception,No named misconception,0.9979,No named misconception,False,False
+732,89443,\( -13 \),No named misconception,No named misconception,0.9204,No named misconception,False,False
+1682,89443,\( -13 \),No named misconception,No named misconception,0.9245,No named misconception,False,False
+800,89443,\( -13 \),Positive,No named misconception,0.9084,No named misconception,True,True
+2404,89443,\( -13 \),No named misconception,No named misconception,0.9856,No named misconception,False,False
+2436,89443,\( -13 \),No named misconception,No named misconception,0.9453,No named misconception,False,False
+626,89443,\( 3 \),Positive,Positive,0.9466,Positive,False,False
+1622,89443,\( -13 \),No named misconception,No named misconception,0.9978,No named misconception,False,False
+1824,89443,\( 13 \),Positive,Positive,0.992,Positive,False,False
+771,89443,\( -13 \),No named misconception,No named misconception,0.938,No named misconception,False,False
+1332,89443,\( 3 \),Positive,Positive,0.8755,Positive,False,False
+281,89443,\( 3 \),No named misconception,Positive,0.9704,Positive,True,True
+647,89443,\( -13 \),No named misconception,No named misconception,0.9491,No named misconception,False,False
+913,89443,\( -13 \),No named misconception,No named misconception,0.9818,No named misconception,False,False
+916,89443,\( -13 \),No named misconception,No named misconception,0.9561,No named misconception,False,False
+1177,89443,\( 13 \),No named misconception,Positive,0.9429,Positive,True,True
+2104,89443,\( -13 \),Tacking,Tacking,0.5515,No named misconception,False,True
+1330,89443,\( -13 \),No named misconception,No named misconception,0.9493,No named misconception,False,False
+1613,89443,\( 3 \),No named misconception,No named misconception,0.9743,Positive,False,True
+2429,89443,\( 13 \),Tacking,Positive,0.5355,Positive,True,True
+1253,89443,\( 13 \),No named misconception,Positive,0.9767,Positive,True,True
+623,89443,\( 13 \),Positive,Positive,0.9911,Positive,False,False
+951,89443,\( 13 \),No named misconception,Positive,0.5024,Positive,True,True
+1932,89443,\( -13 \),No named misconception,No named misconception,0.3796,No named misconception,False,False
+1474,89443,\( 13 \),No named misconception,No named misconception,0.8339,Positive,False,True
+2257,89443,\( -13 \),No named misconception,No named misconception,0.8155,No named misconception,False,False
+237,89443,\( -13 \),No named misconception,No named misconception,0.8829,No named misconception,False,False
+2085,89443,\( -13 \),Tacking,Tacking,0.8268,No named misconception,False,True
+1674,89443,\( 13 \),No named misconception,No named misconception,0.9757,Positive,False,True
+575,89443,\( -13 \),No named misconception,No named misconception,0.9764,No named misconception,False,False
+322,89443,\( 3 \),Positive,Positive,0.8554,Positive,False,False
+1966,89443,\( 3 \),Positive,Positive,0.8686,Positive,False,False
+1245,89443,\( 13 \),No named misconception,No named misconception,0.8722,Positive,False,True
+857,89443,\( 3 \),Positive,Positive,0.8929,Positive,False,False
+2129,89443,\( -13 \),No named misconception,No named misconception,0.9314,No named misconception,False,False
+2035,89443,\( -13 \),Tacking,No named misconception,0.7003,No named misconception,True,True
+147,89443,\( -13 \),No named misconception,No named misconception,0.9961,No named misconception,False,False
+1489,89443,\( 13 \),Positive,Positive,0.9744,Positive,False,False
+1291,89443,\( -13 \),No named misconception,No named misconception,0.9304,No named misconception,False,False
+230,89443,\( -13 \),No named misconception,Positive,0.6018,No named misconception,True,False
+2462,89443,\( 13 \),Positive,Positive,0.9846,Positive,False,False
+1772,89443,\( 3 \),No named misconception,No named misconception,0.9051,Positive,False,True
+152,89443,\( 3 \),Positive,Positive,0.5879,Positive,False,False
+2067,89443,\( 3 \),Tacking,No named misconception,0.5705,Positive,True,True
+1878,89443,\( 13 \),Positive,Positive,0.9941,Positive,False,False
+2299,89443,\( -13 \),Tacking,Tacking,0.7246,No named misconception,False,True
+240,89443,\( 3 \),Positive,Positive,0.6947,Positive,False,False
+1703,89443,\( 3 \),Positive,Positive,0.9703,Positive,False,False
+1003,89443,\( -13 \),No named misconception,No named misconception,0.9585,No named misconception,False,False
+970,89443,\( -13 \),No named misconception,No named misconception,0.9377,No named misconception,False,False
+210,89443,\( -13 \),Tacking,No named misconception,0.9319,No named misconception,True,True
+1991,89443,\( -13 \),Positive,No named misconception,0.7874,No named misconception,True,True
+2007,89443,\( -13 \),Tacking,Tacking,0.6418,No named misconception,False,True
+330,89443,\( -13 \),Positive,No named misconception,0.9829,No named misconception,True,True
+1104,89443,\( 3 \),No named misconception,No named misconception,0.8763,Positive,False,True
+2140,89443,\( 13 \),No named misconception,No named misconception,0.7596,Positive,False,True
+2326,89443,\( -13 \),No named misconception,No named misconception,0.8564,No named misconception,False,False
+308,89443,\( -13 \),No named misconception,No named misconception,0.9393,No named misconception,False,False
+654,89443,\( 3 \),Positive,Positive,0.7497,Positive,False,False
+2351,89443,\( 3 \),Positive,Positive,0.9726,Positive,False,False
+221,89443,\( -13 \),No named misconception,No named misconception,0.8575,No named misconception,False,False
+1462,89443,\( -13 \),No named misconception,No named misconception,0.7304,No named misconception,False,False
+1054,89443,\( -13 \),No named misconception,No named misconception,0.9978,No named misconception,False,False
+1068,89443,\( 3 \),Positive,Positive,0.9368,Positive,False,False
+2203,89443,\( -13 \),No named misconception,No named misconception,0.837,No named misconception,False,False
+2506,89443,\( 3 \),Positive,Positive,0.8482,Positive,False,False
+2307,89443,\( -13 \),No named misconception,No named misconception,0.969,No named misconception,False,False
+2159,89443,\( -13 \),Positive,No named misconception,0.6147,No named misconception,True,True
+1597,89443,\( -13 \),No named misconception,No named misconception,0.9774,No named misconception,False,False
+1697,89443,\( -13 \),No named misconception,No named misconception,0.6771,No named misconception,False,False
+236,89443,\( 3 \),Positive,Positive,0.9782,Positive,False,False
+915,89443,\( 13 \),Positive,Positive,0.9513,Positive,False,False
+6,89443,\( -13 \),No named misconception,Tacking,0.535,No named misconception,True,False
+1617,89443,\( -13 \),No named misconception,No named misconception,0.9699,No named misconception,False,False
+881,89443,\( 13 \),Positive,Positive,0.9872,Positive,False,False
+977,89443,\( 13 \),Positive,Positive,0.9044,Positive,False,False
+312,89443,\( -13 \),Tacking,Tacking,0.7797,No named misconception,False,True
+1457,89443,\( -13 \),Positive,No named misconception,0.8553,No named misconception,True,True
+1968,89443,\( 13 \),Positive,Positive,0.989,Positive,False,False
+1635,89443,\( 3 \),Positive,No named misconception,0.6997,Positive,True,False
+2456,89443,\( -13 \),No named misconception,Positive,0.502,No named misconception,True,False
+1896,89443,\( 13 \),Tacking,Positive,0.8405,Positive,True,True
+750,89443,\( -13 \),No named misconception,Positive,0.7579,No named misconception,True,False
+1946,89443,\( 3 \),Positive,Positive,0.9289,Positive,False,False
+2272,89443,\( -13 \),No named misconception,No named misconception,0.8463,No named misconception,False,False
+277,89443,\( -13 \),No named misconception,No named misconception,0.6656,No named misconception,False,False
+393,89443,\( -13 \),No named misconception,No named misconception,0.9749,No named misconception,False,False
+1363,89443,\( -13 \),Tacking,Tacking,0.9943,No named misconception,False,True
+2469,89443,\( 13 \),Positive,Positive,0.9798,Positive,False,False
+555,89443,\( 3 \),Tacking,No named misconception,0.7046,Positive,True,True
+1189,89443,\( -13 \),No named misconception,No named misconception,0.9802,No named misconception,False,False
+1140,89443,\( 13 \),Positive,Positive,0.9961,Positive,False,False
+1491,89443,\( -13 \),No named misconception,No named misconception,0.9536,No named misconception,False,False
+522,89443,\( 3 \),Positive,Positive,0.9043,Positive,False,False
+673,89443,\( 3 \),Positive,Positive,0.6429,Positive,False,False
+1705,89443,\( 13 \),Positive,Positive,0.9967,Positive,False,False
+369,89443,\( 3 \),Positive,Positive,0.9744,Positive,False,False
+1857,89443,\( -13 \),Tacking,Tacking,0.5667,No named misconception,False,True
+1606,89443,\( -13 \),No named misconception,No named misconception,0.9779,No named misconception,False,False
+1377,89443,\( -13 \),No named misconception,No named misconception,0.8696,No named misconception,False,False
+691,89443,\( 3 \),Positive,Positive,0.8983,Positive,False,False
+720,89443,\( -13 \),Positive,Positive,0.651,No named misconception,False,True
+1196,89443,\( -13 \),No named misconception,Tacking,0.4214,No named misconception,True,False
+1360,89443,\( -13 \),No named misconception,No named misconception,0.758,No named misconception,False,False
+2045,89443,\( -13 \),No named misconception,No named misconception,0.9942,No named misconception,False,False
+2161,89443,\( -13 \),No named misconception,No named misconception,0.9819,No named misconception,False,False
+1516,89443,\( -13 \),No named misconception,No named misconception,0.7588,No named misconception,False,False
+1924,89443,\( 3 \),Positive,Positive,0.9412,Positive,False,False
+173,89443,\( 13 \),No named misconception,Positive,0.7208,Positive,True,True
+2039,89443,\( 13 \),Positive,Positive,0.975,Positive,False,False
+208,89443,\( -13 \),Positive,No named misconception,0.6991,No named misconception,True,True
+138,89443,\( -13 \),No named misconception,No named misconception,0.6223,No named misconception,False,False
+439,89443,\( -13 \),No named misconception,No named misconception,0.9903,No named misconception,False,False
+832,89443,\( -13 \),Positive,No named misconception,0.9581,No named misconception,True,True
+1679,89443,\( 13 \),No named misconception,Positive,0.7147,Positive,True,True
+1719,89443,\( -13 \),No named misconception,No named misconception,0.9569,No named misconception,False,False
+963,89443,\( 13 \),Positive,Positive,0.6307,Positive,False,False
+1689,89443,\( 13 \),Positive,Positive,0.9512,Positive,False,False
+650,91695,\( 20 \),No named misconception,No named misconception,0.5617,No named misconception,False,False
+2282,91695,\( 22 \),Wrong term,No named misconception,0.5644,Wrong term,True,False
+2371,91695,\( 20 \),No named misconception,No named misconception,0.8392,No named misconception,False,False
+1834,91695,\( 22 \),Wrong term,Wrong term,0.8904,Wrong term,False,False
+1067,91695,\( 22 \),No named misconception,Wrong term,0.4868,Wrong term,True,True
+653,91695,\( 22 \),Wrong term,Wrong term,0.8892,Wrong term,False,False
+794,91695,\( 36 \),Firstterm,No named misconception,0.496,No named misconception,True,True
+1208,91695,\( 36 \),No named misconception,No named misconception,0.934,No named misconception,False,False
+1916,91695,\( 36 \),No named misconception,No named misconception,0.8116,No named misconception,False,False
+1609,91695,\( 22 \),Wrong term,Wrong term,0.9734,Wrong term,False,False
+898,91695,\( 36 \),No named misconception,No named misconception,0.8337,No named misconception,False,False
+510,91695,\( 22 \),Wrong term,Wrong term,0.7817,Wrong term,False,False
+2021,91695,\( 22 \),Wrong term,Wrong term,0.9706,Wrong term,False,False
+666,91695,\( 22 \),No named misconception,Wrong term,0.6011,Wrong term,True,True
+681,91695,\( 20 \),No named misconception,No named misconception,0.6132,No named misconception,False,False
+684,91695,\( 20 \),No named misconception,No named misconception,0.6312,No named misconception,False,False
+575,91695,\( 22 \),Wrong term,Wrong term,0.7411,Wrong term,False,False
+756,91695,\( 36 \),No named misconception,No named misconception,0.4221,No named misconception,False,False
+829,91695,\( 22 \),Wrong term,Wrong term,0.9684,Wrong term,False,False
+843,91695,\( 22 \),Wrong term,Wrong term,0.9469,Wrong term,False,False
+1166,91695,\( 22 \),No named misconception,No named misconception,0.6179,Wrong term,False,True
+2078,91695,\( 22 \),Wrong term,Wrong term,0.912,Wrong term,False,False
+2089,91695,\( 22 \),No named misconception,Wrong term,0.5022,Wrong term,True,True
+2141,91695,\( 22 \),Wrong term,No named misconception,0.6559,Wrong term,True,False
+2567,91695,\( 22 \),No named misconception,Wrong term,0.5045,Wrong term,True,True
+2521,91695,\( 36 \),Wrong term,No named misconception,0.8151,No named misconception,True,True
+2774,91695,\( 22 \),Wrong term,Wrong term,0.677,Wrong term,False,False
+2062,91695,\( 22 \),No named misconception,Wrong term,0.6172,Wrong term,True,True
+1286,91695,\( 22 \),Wrong term,Wrong term,0.9137,Wrong term,False,False
+1627,91695,\( 20 \),No named misconception,Wrong term,0.6884,No named misconception,True,False
+509,91695,\( 22 \),Wrong term,Wrong term,0.8191,Wrong term,False,False
+1379,91695,\( 22 \),Wrong term,Wrong term,0.9145,Wrong term,False,False
+1079,91695,\( 36 \),No named misconception,No named misconception,0.5118,No named misconception,False,False
+2373,91695,\( 22 \),Wrong term,Wrong term,0.8227,Wrong term,False,False
+1049,91695,\( 22 \),No named misconception,No named misconception,0.5291,Wrong term,False,True
+973,91695,\( 36 \),No named misconception,No named misconception,0.6744,No named misconception,False,False
+1855,91695,\( 22 \),Wrong term,Wrong term,0.8729,Wrong term,False,False
+1254,91695,\( 36 \),Firstterm,Firstterm,0.5713,No named misconception,False,True
+1909,91695,\( 22 \),Wrong term,Wrong term,0.9026,Wrong term,False,False
+2127,91695,\( 22 \),Wrong term,Wrong term,0.9357,Wrong term,False,False
+2026,91695,\( 22 \),Wrong term,Wrong term,0.7178,Wrong term,False,False
+2656,91695,\( 22 \),Wrong term,Wrong term,0.9573,Wrong term,False,False
+2098,91695,\( 22 \),No named misconception,No named misconception,0.5999,Wrong term,False,True
+2006,91695,\( 22 \),Wrong term,Wrong term,0.9743,Wrong term,False,False
+623,91695,\( 22 \),Wrong term,Wrong term,0.9096,Wrong term,False,False
+2067,91695,\( 22 \),Wrong term,Wrong term,0.9382,Wrong term,False,False
+2712,91695,\( 22 \),No named misconception,No named misconception,0.6945,Wrong term,False,True
+211,91695,\( 20 \),Wrong term,Wrong term,0.6166,No named misconception,False,True
+1343,91695,\( 22 \),Wrong term,Wrong term,0.8688,Wrong term,False,False
+1899,91695,\( 22 \),Wrong term,Wrong term,0.8126,Wrong term,False,False
+1189,91695,\( 22 \),No named misconception,Wrong term,0.4363,Wrong term,True,True
+2542,91695,\( 36 \),No named misconception,No named misconception,0.7727,No named misconception,False,False
+483,91695,\( 22 \),Wrong term,Wrong term,0.7903,Wrong term,False,False
+1307,91695,\( 22 \),Wrong term,Wrong term,0.9809,Wrong term,False,False
+1697,91695,\( 22 \),No named misconception,Wrong term,0.6231,Wrong term,True,True
+91,91695,\( 22 \),Wrong term,Wrong term,0.9229,Wrong term,False,False
+2738,91695,\( 22 \),Wrong term,Wrong term,0.5924,Wrong term,False,False
+809,91695,\( 22 \),Wrong term,Wrong term,0.8969,Wrong term,False,False
+1709,91695,\( 22 \),No named misconception,Wrong term,0.8504,Wrong term,True,True
+2766,91695,\( 22 \),Wrong term,Wrong term,0.7814,Wrong term,False,False
+2391,91695,\( 36 \),Firstterm,No named misconception,0.4468,No named misconception,True,True
+1951,91695,\( 22 \),Wrong term,Wrong term,0.8591,Wrong term,False,False
+1359,91695,\( 22 \),Wrong term,Wrong term,0.7778,Wrong term,False,False
+386,104665,\( 64 \) hours,Base rate,No named misconception,0.7427,No named misconception,True,True
+507,104665,\( 768 \) hours,Multiplying by 4,Multiplying by 4,0.9579,Multiplying by 4,False,False
+787,104665,\( 768 \) hours,Multiplying by 4,Multiplying by 4,0.8205,Multiplying by 4,False,False
+777,104665,\( 768 \) hours,Multiplying by 4,Multiplying by 4,0.9302,Multiplying by 4,False,False
+842,104665,\( 768 \) hours,Multiplying by 4,Multiplying by 4,0.9311,Multiplying by 4,False,False
+113,104665,\( 768 \) hours,Multiplying by 4,Multiplying by 4,0.9778,Multiplying by 4,False,False
+65,104665,\( 64 \) hours,No named misconception,No named misconception,0.9494,No named misconception,False,False
+502,104665,\( 192 \) hours,No named misconception,No named misconception,0.9908,No named misconception,False,False
+898,109465,Unlikely,Scale,Scale,0.5515,No named misconception,False,True
+706,109465,Unlikely,No named misconception,No named misconception,0.886,No named misconception,False,False
+952,109465,Unlikely,No named misconception,No named misconception,0.7812,No named misconception,False,False
+1100,109465,Unlikely,No named misconception,No named misconception,0.6942,No named misconception,False,False
+510,109465,Unlikely,Scale,Scale,0.833,No named misconception,False,True
+842,109465,Unlikely,No named misconception,No named misconception,0.7807,No named misconception,False,False
+57,109465,Impossible,Scale,No named misconception,0.7054,No named misconception,True,True
+50,109465,Unlikely,Scale,No named misconception,0.7714,No named misconception,True,True
+90,109465,Unlikely,No named misconception,No named misconception,0.7106,No named misconception,False,False
+756,109465,Impossible,No named misconception,No named misconception,0.9106,No named misconception,False,False
+421,109465,Unlikely,Scale,Scale,0.6601,No named misconception,False,True
+465,109465,Unlikely,No named misconception,No named misconception,0.879,No named misconception,False,False
+811,109465,Unlikely,No named misconception,No named misconception,0.504,No named misconception,False,False
+851,109465,Certain,No named misconception,No named misconception,0.7778,No named misconception,False,False
+1114,109465,Unlikely,No named misconception,No named misconception,0.8109,No named misconception,False,False
+271,109465,Unlikely,Scale,No named misconception,0.7297,No named misconception,True,True
+218,109465,Unlikely,No named misconception,No named misconception,0.6608,No named misconception,False,False
+766,109465,Unlikely,Scale,Scale,0.6304,No named misconception,False,True
+214,109465,Unlikely,No named misconception,No named misconception,0.7872,No named misconception,False,False
+171,109465,Unlikely,Scale,Scale,0.7188,No named misconception,False,True
+108,109465,Unlikely,Scale,Scale,0.8874,No named misconception,False,True
+837,109465,Unlikely,No named misconception,No named misconception,0.8763,No named misconception,False,False
+544,109465,Unlikely,No named misconception,No named misconception,0.9084,No named misconception,False,False
+492,109465,Certain,Certainty,No named misconception,0.4459,No named misconception,True,True
+508,109465,Unlikely,Scale,Scale,0.7547,No named misconception,False,True
+1093,109465,Unlikely,No named misconception,No named misconception,0.9299,No named misconception,False,False
+244,109465,Certain,No named misconception,No named misconception,0.8914,No named misconception,False,False
+486,109465,Unlikely,No named misconception,No named misconception,0.7292,No named misconception,False,False
+496,109465,Unlikely,No named misconception,Scale,0.7004,No named misconception,True,False
+868,109465,Unlikely,No named misconception,Scale,0.5197,No named misconception,True,False
+655,109465,Unlikely,No named misconception,No named misconception,0.7392,No named misconception,False,False
+399,109465,Unlikely,No named misconception,No named misconception,0.7751,No named misconception,False,False
+874,109465,Unlikely,No named misconception,Scale,0.5908,No named misconception,True,False

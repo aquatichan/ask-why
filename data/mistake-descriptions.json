@@ -1,0 +1,71 @@
+{
+ "31774": {
+  "FlipChange": "Flips (inverts) the wrong fraction or number when changing the division into a multiplication.",
+  "Mult": "Multiplies the numbers instead of dividing them.",
+  "SwapDividend": "Swaps the order of the division, dividing the second number by the first."
+ },
+ "31777": {
+  "Incomplete": "Does only the first step of the method and stops before the final answer.",
+  "Irrelevant": "Uses a number or operation that has nothing to do with the problem, or just halves or guesses from the numbers shown.",
+  "Wrong Fraction": "Finds the amount for the other part (the wrong fraction) instead of the part asked for."
+ },
+ "32835": {
+  "Ignores zeroes": "Ignores the zeros after the decimal point, so reads the decimal digits as if the zeros were not there.",
+  "Longer is bigger": "Thinks a decimal with more digits is a bigger number.",
+  "Shorter is bigger": "Thinks a decimal with fewer digits is a bigger number.",
+  "Whole numbers larger": "Thinks a whole number is larger than any decimal."
+ },
+ "76870": {
+  "Definition": "Does not understand what a regular polygon is, or matches the picture to a named shape.",
+  "Interior": "Misuses the interior angle, for example dividing 360 or another total by it as if it were an exterior angle.",
+  "Unknowable": "Thinks the number of sides cannot be known because only part of the shape or one angle is given."
+ },
+ "89443": {
+  "Positive": "Thinks two negatives always make a positive, or that the answer must be positive.",
+  "Tacking": "Ignores the negative signs, works with the plain numbers, then tacks a negative sign onto the result."
+ },
+ "31772": {
+  "Incomplete": "Finds a correct fraction but does not simplify it to its simplest form.",
+  "WNB": "Whole number bias: treats top and bottom as separate counts, comparing one part with the other part instead of with the whole."
+ },
+ "31778": {
+  "Additive": "Adds or subtracts the same amount on the top and bottom instead of multiplying or dividing.",
+  "Irrelevant": "Uses a number or relationship that does not relate to equivalent fractions, such as only what goes into a number.",
+  "WNB": "Whole number bias: treats tops and bottoms as separate whole numbers, for example copying the top number across."
+ },
+ "32829": {
+  "Adding terms": "Reads a number next to a letter as adding, so subtracts to find the letter.",
+  "Inverse operation": "Uses the wrong inverse operation, such as multiplying when they should divide.",
+  "Not variable": "Treats the letter as a missing digit in a number instead of a value being multiplied."
+ },
+ "32833": {
+  "Duplication": "Multiplies both the top and the bottom of the fraction by the whole number.",
+  "Inversion": "Flips a number or multiplies only the bottom of the fraction, as if dividing.",
+  "Wrong Operation": "Uses a different operation such as adding instead of multiplying."
+ },
+ "33471": {
+  "Incomplete": "Does only part of the method, such as finding one share, and stops before the final answer.",
+  "Wrong fraction": "Finds the amount for the other colour (the wrong fraction) instead of the one asked for."
+ },
+ "33472": {
+  "Adding across": "Adds the tops together and adds the bottoms together.",
+  "Denominator-only change": "Changes the bottoms to a common denominator but does not change the tops to match.",
+  "Incorrect equivalent fraction addition": "Tries to make equivalent fractions with a common denominator but makes a mistake converting or adding them."
+ },
+ "33474": {
+  "Division": "Thinks taking a fraction of an amount means dividing the fractions.",
+  "Subtraction": "Thinks eating or taking part of it means subtracting the fractions."
+ },
+ "91695": {
+  "Firstterm": "Multiplies the first pattern by the pattern number instead of following the growth.",
+  "Wrong term": "Continues the pattern correctly but gives the number for the wrong pattern, such as the next one."
+ },
+ "104665": {
+  "Base rate": "Works out the time for a different number of people, or a single share, and stops there.",
+  "Multiplying by 4": "Scales the hours up as the people go up, treating it as direct proportion."
+ },
+ "109465": {
+  "Certainty": "Thinks a probability close to 1 means it will definitely happen.",
+  "Scale": "Misreads the probability scale, for example thinking 0.9 is a small number or a small chance."
+ }
+}
