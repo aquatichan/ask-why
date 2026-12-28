@@ -63,14 +63,23 @@ function slips() {
   });
 }
 
+let wanted;
 async function choose(q, option) {
-  const before = state.q;
-  state.q = q;
-  try { await load(q); } catch {
-    state.q = before; $("pick").value = before;
-    $("sub").textContent = "That question did not load. Check your connection and pick it again.";
+  // The old class stays up, and can't be pressed, until the new one has arrived. The last pick wins.
+  wanted = q;
+  $("sort").setAttribute("aria-busy", "true");
+  const held = [$("options"), document.querySelector(".desk")];
+  held.forEach((x) => { x.inert = true; });
+  const failed = await load(q).then(() => false, () => true);
+  if (wanted !== q) return;
+  $("sort").removeAttribute("aria-busy");
+  held.forEach((x) => { x.inert = !models[state.q]; });
+  if (failed) {
+    $("pick").value = state.q;
+    $("sub").textContent = `That question did not load. Check your connection and ${models[state.q] ? "pick it again" : "reload the page"}.`;
     return;
   }
+  state.q = q;
   const counts = {};
   for (const a of models[q].answers) counts[a.option] = (counts[a.option] || 0) + 1;
   const list = Object.keys(models[q].key).sort((a, b) => (counts[b] || 0) - (counts[a] || 0));
@@ -195,7 +204,7 @@ $("add").addEventListener("submit", (e) => {
 });
 $("only").addEventListener("change", (e) => { state.only = e.target.checked; state.open = null; draw(); });
 $("clear").addEventListener("click", () => { Object.assign(state, { added: [], only: false, open: null }); draw(); });
-$("weakbtn").addEventListener("click", async () => { await choose("33474"); state.sorted = true; draw(); });
+$("weakbtn").addEventListener("click", async () => { await choose("33474"); if (state.q === "33474") { state.sorted = true; draw(); } });
 $("print").hidden = self !== top; // embedded previews block printing
 $("print").addEventListener("click", () => window.print());
 $("copy").addEventListener("click", async (e) => {

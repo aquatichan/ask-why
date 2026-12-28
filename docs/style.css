@@ -44,6 +44,7 @@ select{width:100%;height:44px;padding:0 12px;border:1px solid #8c9aa3;border-rad
 .main:hover{background:#2f4459}.main:active{transform:scale(.98)}
 #after{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;margin-top:16px;min-height:32px}
 .check{display:flex;gap:8px;align-items:center;cursor:pointer}
+[aria-busy] .desk,[aria-busy] #options{opacity:.5;transition:opacity .15s .15s}
 .check input{width:20px;height:20px;accent-color:var(--red)}#only{accent-color:#1c2b3a}
 #score{color:var(--red);font-weight:600}
 #piles{margin-top:24px}
