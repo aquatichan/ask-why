@@ -138,7 +138,7 @@ function draw(still = false) {
   const rated = all.filter((s) => s.rater && s.pile !== UNSURE && !(s.id in state.moved));
   $("score").textContent = state.sorted && state.raters && rated.length ? `Of the ${rated.length} it sorted, Ask Why differs from the raters on ${rated.filter((s) => s.rater !== s.pile).length}. The answer key differs on ${rated.filter((s) => s.rater !== key).length}.` : "";
 
-  $("weaker").hidden = !(state.q === "33472" && state.raters);
+  $("weaker").hidden = !(state.q === "33472" && state.raters && !state.only);
   $("piles").className = !all.length ? "" : state.sorted ? "sorted" : "loose";
   if (!all.length) $("piles").replaceChildren(el("p", {}, state.only ? "None of your students are on this answer yet. Add their reasons below." : "No student in the test set gave this answer. Add reasons from your own class below."));
   else if (!state.sorted) $("piles").replaceChildren(...all.map(slipNode));
