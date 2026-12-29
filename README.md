@@ -1,6 +1,6 @@
 # Ask Why
 
-Shows a maths teacher which students' reasons back up the answer key, and which don't. Built for ConstructEd 2026.
+Same wrong answer, different reasons. Sorts a maths class by what students wrote, so the teacher can plan a next step for each group. Built for ConstructEd 2026.
 
 ![23 answers of 3/8 sorted into three groups by the reason each student gave](docs/screenshot.png)
 
